@@ -1,0 +1,17 @@
+# dependencies & builds
+node_modules/
+dist/
+build/
+
+# secrets - NEVER commit these
+.env
+.env.*
+!.env.example
+
+# logs / OS / editor
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
