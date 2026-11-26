@@ -1200,3 +1200,50 @@ main,
     transform: none
   }
 }
+/* ===== Spacing and mobile fixes ===== */
+html{-webkit-text-size-adjust:100%;overflow-x:hidden}
+.section{padding:clamp(48px,6.5vw,88px) 0}
+.heading{margin-bottom:clamp(24px,4vw,40px)}
+.heading h2{font-size:clamp(1.7rem,4.2vw,2.8rem)}
+.card{padding:clamp(18px,2.4vw,26px)}
+.hero{padding:104px 0 56px}
+.hero h1{margin:20px 0 6px}
+.lead{margin:14px 0 26px}
+.certs{margin-top:32px}
+.footer{padding:32px 0}
+.contact{padding:clamp(20px,4vw,48px);gap:32px}
+
+@media (max-width:960px){
+  .hero{min-height:auto;padding:92px 0 40px}
+  .hero-visual{min-height:300px}
+  .avatar{width:min(240px,62%)}
+}
+
+@media (max-width:860px){
+  .nav-links{position:absolute;top:calc(100% + 8px);left:16px;right:16px;max-height:calc(100svh - 90px);overflow-y:auto}
+}
+
+@media (max-width:680px){
+  .container,.container.narrow,.nav-inner{width:calc(100% - 32px)}
+  .hero h1{font-size:clamp(2.5rem,13vw,3.4rem)}
+  .role{font-size:1.2rem}
+  .lead{font-size:1rem}
+  .hero .cta-row .magnetic{display:block;flex:1 1 100%}
+  .hero .cta-row .btn{width:100%;justify-content:center}
+  .form .magnetic{display:block}
+  .form .btn{width:100%;justify-content:center}
+  .float-badge{font-size:.72rem;padding:6px 11px}
+  .fb-0{left:2%}.fb-1{right:2%}.fb-2{left:0}.fb-3{right:4%}.fb-4{right:22%}
+  .shot,.featured .shot{padding:14px}
+  .project-body{padding:20px}
+  .project h3{font-size:1.3rem}
+  .featured h3{font-size:1.6rem}
+  .skills-grid,.services-grid{grid-template-columns:1fr}
+  .stat b{font-size:2.2rem}
+  .timeline{padding-left:26px}
+  .timeline::before{left:5px}
+  .t-dot{left:-26px;top:24px;width:14px;height:14px}
+  .footer-inner{flex-direction:column;text-align:center}
+  .adm-tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}
+  .adm-tabs button{white-space:nowrap}
+}
