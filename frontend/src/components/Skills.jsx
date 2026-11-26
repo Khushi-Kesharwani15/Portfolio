@@ -6,7 +6,7 @@ export default function Skills() {
     <section id="skills" className="section">
       <div className="container">
         <Heading title="Tools I build with" sub="The ring around each skill shows how comfortable I am with it day to day." />
-        <div className="skills-grid">
+        <div className="skills-grid" style={{ '--cols': Math.min(skills.length, 6) }}>
           {skills.map((g, i) => (
             <Reveal key={g.title} delay={i * 70} className="glass card skill-card">
               <h3>{g.title}</h3>
